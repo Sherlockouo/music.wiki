@@ -24,3 +24,14 @@ pnpm i
 ### 3.2 启动项目 
 根目录下执行
 `pnpm dev`
+
+## 4. 如何打包
+### 4.1 在项目根目录(music or 你项目名称的根目录)下执行一下命令build
+
+```pnpm build```
+
+### 4.2 去packages/desktop下执行一下命令进行打包
+> 理论上和执行 pnpm pack是一样的但是，我这里不行，所以就单独拿出来到命令行执行
+
+```pnpm electron-builder build -c .electron-builder.config.js```
+
