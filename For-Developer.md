@@ -31,7 +31,13 @@ pnpm i
 ```pnpm build```
 
 ### 4.2 去packages/desktop下执行一下命令进行打包
-> 理论上和执行 pnpm pack是一样的但是，我这里不行，所以就单独拿出来到命令行执行
+> 理论上和执行 pnpm pack是一样的但是，我这里不行(应该是pack命令冲突了,后面会更新下打包命令)，所以就单独拿出来到命令行执行
 
-```pnpm electron-builder build -c .electron-builder.config.js```
+```
+// 1. 方式一(todo)
+pnpm package
+// 2. 方式二
+pnpm electron-builder build -c .electron-builder.config.js
+
+```
 
