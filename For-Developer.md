@@ -10,11 +10,13 @@
 ### 1.2 安装pnpm 
 ```
 // 这将为你安装pnpm包管理器
+
 npm i -g pnpm 
 ```
 ## 2. 进入项目根目录
 ```
 // 安装项目依赖
+
 pnpm i 
 ``` 
 
@@ -26,18 +28,11 @@ pnpm i
 `pnpm dev`
 
 ## 4. 如何打包
-### 4.1 在项目根目录(music or 你项目名称的根目录)下执行一下命令build
-
-```pnpm build```
-
-### 4.2 去packages/desktop下执行一下命令进行打包
-> 理论上和执行 pnpm pack是一样的但是，我这里不行(应该是pack命令冲突了,后面会更新下打包命令)，所以就单独拿出来到命令行执行
 
 ```
-// 1. 方式一(todo)
+// 根目录执行以下命令
+
 pnpm package
-// 2. 方式二
-pnpm electron-builder build -c .electron-builder.config.js
 
 ```
 
