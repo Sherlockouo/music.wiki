@@ -1,5 +1,11 @@
 # 如何参与开发？
 ## 1. 安装node,pnpm环境(如果已经完成，跳过)
+```
+// 也许你需要处理下 electron镜像的位置
+pnpm config set electron_mirror=https://repo.huaweicloud.com/electron/
+// registry 我用的是 
+registry=http://mirrors.cloud.tencent.com/npm/
+```
 ### 1.1 安装node
 推荐使用 nvm进行node版本管理 
 [nvm-github地址](https://github.com/nvm-sh/nvm)
