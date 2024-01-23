@@ -11,7 +11,7 @@ registry=http://mirrors.cloud.tencent.com/npm/
 [nvm-github地址](https://github.com/nvm-sh/nvm)
 
 `node >= 16.0.0` 我用的 `v18.12.1`（推荐版本)
-[node下载地址](https://nodejs.org/en)
+[node下载地址](https://nodejs.org/dist/)
 
 ### 1.2 安装 pnpm 
 ```
