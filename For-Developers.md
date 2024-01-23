@@ -28,7 +28,7 @@ pnpm i
 
 ## 3. 安装完成后
 ### 3.1 拷贝env文件
- 将`.env.example` 文件到 `.env`。 根目录 和 server目录下都有一个
+ 将根目录 和 server目录下的`.env.example` 文件原地复制一个，并改名为 `.env`。
 ### 3.2 启动项目 
 根目录下执行
 `pnpm dev`
