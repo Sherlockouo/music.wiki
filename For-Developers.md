@@ -7,7 +7,7 @@ pnpm config set electron_mirror=https://repo.huaweicloud.com/electron/
 registry=http://mirrors.cloud.tencent.com/npm/
 ```
 ### 1.1 安装 node
-推荐使用 nvm（无 windows 版本） 进行 node 版本管理 
+推荐使用 nvm 进行 node 版本管理 
 [nvm-github地址](https://github.com/nvm-sh/nvm)
 
 `node >= 16.0.0` 我用的 `v18.12.1`（推荐版本)
